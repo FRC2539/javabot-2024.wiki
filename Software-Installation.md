@@ -13,6 +13,10 @@ PathPlanner:
 
 [https://pathplanner.dev/gui-getting-started.html#install-pathplanner](https://pathplanner.dev/gui-getting-started.html#install-pathplanner)
 
+Git:
+
+[https://git-scm.com/download/win](https://git-scm.com/download/win) (winget method is easiest)
+
 ### Driver Station Computer:
 FRC Game Tools:
 
@@ -29,5 +33,9 @@ Advantage Scope:
 PathPlanner:
 
 [https://pathplanner.dev/gui-getting-started.html#install-pathplanner](https://pathplanner.dev/gui-getting-started.html#install-pathplanner)
+
+Git:
+
+[https://git-scm.com/download/win](https://git-scm.com/download/win) (winget method is easiest)
 
 
