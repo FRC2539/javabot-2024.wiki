@@ -1,13 +1,13 @@
 This is a guide to what software should be installed on different computers.
 
-### Basic Programming Computer:
+### Basic Programming Computer
 WPILib VS Code:
 
 [https://docs.wpilib.org/en/stable/docs/zero-to-robot/step-2/wpilib-setup.html](https://docs.wpilib.org/en/stable/docs/zero-to-robot/step-2/wpilib-setup.html)
 
 Advantage Scope:
 
-[https://github.com/Mechanical-Advantage/AdvantageScope/releases/tag/v3.2.1](https://github.com/Mechanical-Advantage/AdvantageScope/releases/tag/v3.2.1)
+[https://github.com/Mechanical-Advantage/AdvantageScope/releases](https://github.com/Mechanical-Advantage/AdvantageScope/releases)
 
 PathPlanner:
 
@@ -17,7 +17,7 @@ Git:
 
 [https://git-scm.com/download/win](https://git-scm.com/download/win) (winget method is easiest)
 
-### Driver Station Computer:
+### Driver Station Computer
 FRC Game Tools:
 
 [https://docs.wpilib.org/en/stable/docs/zero-to-robot/step-2/frc-game-tools.html](https://docs.wpilib.org/en/stable/docs/zero-to-robot/step-2/frc-game-tools.html)
@@ -28,7 +28,7 @@ WPILib VS Code:
 
 Advantage Scope:
 
-[https://github.com/Mechanical-Advantage/AdvantageScope/releases/tag/v3.2.1](https://github.com/Mechanical-Advantage/AdvantageScope/releases/tag/v3.2.1)
+[https://github.com/Mechanical-Advantage/AdvantageScope/releases](https://github.com/Mechanical-Advantage/AdvantageScope/releases)
 
 PathPlanner:
 
@@ -38,4 +38,6 @@ Git:
 
 [https://git-scm.com/download/win](https://git-scm.com/download/win) (winget method is easiest)
 
+Elastic:
 
+[https://github.com/Gold872/elastic-dashboard/releases](https://github.com/Gold872/elastic-dashboard/releases)
