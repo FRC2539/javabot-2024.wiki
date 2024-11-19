@@ -1,3 +1,6 @@
+> [!WARNING]  
+> This stuff is all old and outdated.
+
 ## Zeroing Modules
 
 Open Phoenix Tuner X and import the config the robot code. Then, export the generated constants only, **not** the generated project. When importing, there will be a few changes in the file. Pretty much undo every single one except for the ones affecting what you are trying to modify. (In this case, module offsets.)
